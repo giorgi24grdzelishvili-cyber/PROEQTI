@@ -1,0 +1,321 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+}
+
+.navbar {
+  height: 70px;
+  background: #0b0b0b;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 25px;
+  z-index: 1000;
+  font-family: "Poppins", sans-serif;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.riot-logo {
+  height: 32px;
+}
+
+.logo {
+  height: 32px;
+}
+
+nav a {
+    color: #bcbcbc;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    margin-right: 15px;
+    position: relative;
+    padding: 8px 16px; 
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+nav a:hover {
+    color: #fff;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    bottom: -15px;
+    left: 0;
+    width: 0;
+    height: 3px;
+    background-color: #00bcd4;
+    transition: width 0.3s ease;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+}
+
+.play-btn {
+  background: #00bcd4;
+  color: #000;
+  border: none;
+  padding: 10px 25px;
+  font-weight: bold;
+  border-radius: 15px;
+  cursor: pointer;
+}
+
+.play-btn:hover {
+  background: #00a5bb;
+  color: rgb(209, 197, 28);
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  background: #1a1a1a;
+  border-radius: 4px;
+  overflow: hidden;
+  width: 36px;
+  transition: width 0.4s ease;
+}
+
+.search input {
+  width: 0;
+  opacity: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: white;
+  padding: 8px;
+  transition: 0.3s;
+}
+
+.search-icon {
+  padding: 8px 10px;
+  cursor: pointer;
+  color: #bcbcbc;
+}
+
+.search:hover {
+  width: 220px;
+}
+
+.search:hover input {
+  width: 180px;
+  opacity: 1;
+}
+
+.language {
+  position: relative;
+}
+
+.language select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  width: 36px;
+  height: 36px;
+  cursor: pointer;
+  background: #1a1a1a url("data:image/svg+xml,%3Csvg fill='white' xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2a10 10 0 100 20 10 10 0 000-20zm7.93 9h-3.18a15.8 15.8 0 00-1.4-5.12A8.02 8.02 0 0119.93 11zM12 4c.9 1.27 1.64 3.03 2.06 5H9.94C10.36 7.03 11.1 5.27 12 4zM4.07 13h3.18c.27 1.87.82 3.6 1.4 5.12A8.02 8.02 0 014.07 13zm3.18-2H4.07a8.02 8.02 0 014.4-5.12A15.8 15.8 0 007.25 11zM12 20c-.9-1.27-1.64-3.03-2.06-5h4.12c-.42 1.97-1.16 3.73-2.06 5zm3.75-7H8.25c-.14-.65-.23-1.32-.23-2s.09-1.35.23-2h7.5c.14.65.23 1.32.23 2s-.09 1.35-.23 2zm.6 5.12c.58-1.52 1.13-3.25 1.4-5.12h3.18a8.02 8.02 0 01-4.58 5.12z") no-repeat center;
+  background-size: 18px;
+  border: none;
+  border-radius: 4px;
+  color: transparent;
+}
+
+.language select option {
+  background: white;
+  color: black;
+}
+
+.language select {
+  max-height: 36px;
+}
+
+.language select:focus {
+  outline: none;
+}
+
+
+
+
+.text {
+  width: 100%;
+  height: 50%;
+  justify-content: center;
+  text-align: center;
+  margin-top: 65px;
+  color: #0f1a33;
+  font-family: 'Friz Quadrata', sans-serif; 
+}
+.p1{
+  font-size: 21px;
+}
+.champh1{
+  margin-top: 20px;
+  font-size: 60px;
+   
+}
+.p2{
+  margin-top: 20px;
+}
+.championscontainer {
+  font-family: 'Friz Quadrata', sans-serif; 
+  display: grid;
+  grid-template-columns: repeat(4, 330px); 
+  gap: 16px;
+  justify-content: center; 
+  margin: 100px auto;
+}
+
+
+.champlink{
+  
+  height: 44.7vh;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.champions {
+  display: flex;
+  flex-direction: column;
+  
+  height: 60vh;
+  overflow: hidden;
+}
+
+.imgzoma img {
+  width: 100%;
+  height: auto; 
+  object-fit: cover;
+  display: block;
+}
+
+.champname {
+  height: 50px; 
+  background-color: #0f1a33;
+  color: white;
+  display: flex;
+  align-items: center;
+  padding-left: 10px;
+  font-weight: bold;
+  
+}
+.champlink:hover .imgzoma img {
+  transform: scale(1.1);
+  filter: brightness(100%);
+  
+}
+
+.champlink:hover .champname {
+  color: #fff; 
+  background-color: #3b4353; 
+  margin-top: 10px;
+}
+
+
+/* ?????????????????????????????? */
+@media screen and (max-width: 1385px) {
+  .championscontainer {
+  display: grid;
+  grid-template-columns: repeat(4, 290px); 
+  gap: 16px;
+  justify-content: center; 
+  margin: 100px auto;
+}
+
+
+
+}
+@media screen and (max-width: 1225px) {
+  .championscontainer {
+  display: grid;
+  grid-template-columns: repeat(4, 250px); 
+  gap: 16px;
+  justify-content: center; 
+  margin: 100px auto;
+}
+
+
+
+}
+@media screen and (max-width: 1067px) {
+  .championscontainer {
+  display: grid;
+  grid-template-columns: repeat(3, 300px); 
+  gap: 16px;
+  justify-content: center; 
+  margin: 100px auto;
+}
+
+
+
+}
+@media screen and (max-width: 950px) {
+  .championscontainer {
+  display: grid;
+  grid-template-columns: repeat(2, 330px); 
+  gap: 16px;
+  justify-content: center; 
+  margin: 100px auto;
+}
+
+
+
+}
+
+@media screen and (max-width: 950px) {
+  .championscontainer {
+  font-family: 'Friz Quadrata', sans-serif; 
+  display: grid;
+  grid-template-columns: repeat(2, 320px); 
+  gap: 16px;
+  justify-content: center; 
+  margin: 100px auto;
+}
+
+
+
+}
+
+@media screen and (max-width: 667px) {
+  .championscontainer {
+  font-family: 'Friz Quadrata', sans-serif; 
+  display: grid;
+  grid-template-columns: repeat(1, 420px); 
+  gap: 16px;
+  justify-content: center; 
+  margin: 100px auto;
+}
+
+.champions {
+  display: flex;
+  flex-direction: column;
+  
+  height: 60vh;
+  overflow: hidden;
+}
+
+}
